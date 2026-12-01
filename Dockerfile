@@ -1,6 +1,6 @@
 # Build environment for ROS: Rust toolchain, disk image tools and QEMU.
 # Used by the top-level Makefile, so the host only needs Docker.
-FROM rust:1.99.1-slim-trixie
+FROM rust:1.100.0-slim-trixie
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
