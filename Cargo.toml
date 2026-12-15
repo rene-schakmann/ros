@@ -16,7 +16,7 @@ publish = false
 # Only used during boot: load the kernel, grab the framebuffer and memory map,
 # then ExitBootServices. After that the kernel drives the hardware itself.
 # (The runtime services, e.g. the real-time clock, stay usable.)
-uefi = { version = "0.41", default-features = false }
+uefi = { version = "0.42", default-features = false }
 # Backs Rust's `alloc` crate (Vec, String, Box) with a fixed-size heap.
 linked_list_allocator = "0.10.6"
 # Spinlocks: the kernel has no threads, but interrupts and the panic path
